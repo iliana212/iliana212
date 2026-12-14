@@ -132,10 +132,10 @@ I am a .NET Developer with over 8 years of experience building web applications 
 </p>
 
 ## 📈 Contribution Graph
-
 <p align="center">
-  <img height="210" width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=iliana212&bg_color=00000000&color=2f81f7&line=2f81f7&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
+  <a href="https://git.io/streak-stats"><img src="https://github-readme-streak-stats.herokuapp.com?user=iliana212&theme=oceanic-next" alt="GitHub Streak" /></a>
 </p>
+
 
 ## 💭 Dev Quote
 

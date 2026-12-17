@@ -31,6 +31,23 @@ I am a .NET Developer with over 8 years of experience building web applications 
 
 ---
 
+### 🏋️ GymCoach
+<p align="center">
+  <a href="https://github.com/iliana212/GymCoach">
+    <img src="assets/projects/gymcoach-banner.jpeg" alt="GymCoach - .NET 10 AI Fitness API" width="50%" />
+  </a>
+</p>
+
+**A .NET 10 Clean Architecture API powered by an AI coaching agent and an MCP server**
+
+- AI coach chat with tools for exercise search, alternatives, and TDEE calculation, plus routine generation.
+- Relational workout session and exercise history tracking alongside jsonb routine persistence.
+- Two-tier HybridCache (in-memory + Redis) for caching exercise catalog responses.
+- Swappable AI providers (Microsoft.Extensions.AI with Groq or Ollama) and bilingual localized responses.
+- Exposed GymCoach.Mcp server (Model Context Protocol) for AI clients to query routines and log sessions.
+
+---
+
 ### 🛒 TechMarket
 <p align="center">
   <a href="https://github.com/iliana212/TechMarket">
